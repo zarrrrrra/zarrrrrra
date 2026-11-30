@@ -53,5 +53,6 @@ Operating at the intersection of data engineering and applied AI, I build scalab
 ![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ---
+
 ### 📫 Connect with Me
 **email**:  zarrrrrrrrrrrrra@gmail.com
